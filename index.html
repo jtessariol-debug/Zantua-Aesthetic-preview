@@ -1,0 +1,402 @@
+
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zantua Aesthetic Wellness | Santo Domingo</title>
+    <meta name="description" content="Zantua Aesthetic Wellness: Depilación láser avanzada, Skin Care y bienestar integral en Santo Domingo. Conecta contigo hoy.">
+    <meta name="keywords" content="depilacion laser, skin care, blanqueamiento intimo, eliminacion de tatuajes, centro estetico, santo domingo">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        /* Custom styles for a premium feel */
+        :root {
+            --color-background: #FDFBF9; /* Soft, warm white */
+            --color-primary: #EAE2D8;    /* Nude/Beige */
+            --color-accent: #B89A7B;     /* Soft Gold */
+            --color-text: #4a4a4a;       /* Dark Gray for text */
+            --color-text-light: #7f7f7f;
+            --color-white: #FFFFFF;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--color-background);
+            color: var(--color-text);
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+
+        /* Animation for elements revealing on scroll */
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+        }
+
+        .reveal.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        
+        /* Premium Button Style */
+        .btn-premium {
+            display: inline-block;
+            background-color: var(--color-accent);
+            color: var(--color-white);
+            padding: 14px 32px;
+            border-radius: 8px;
+            font-weight: 500;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(184, 154, 123, 0.2);
+        }
+
+        .btn-premium:hover {
+            background-color: #a58a6d;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(184, 154, 123, 0.3);
+        }
+        
+        .btn-secondary {
+            display: inline-block;
+            background-color: transparent;
+            color: var(--color-accent);
+            border: 1px solid var(--color-primary);
+            padding: 14px 32px;
+            border-radius: 8px;
+            font-weight: 500;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            transition: all 0.3s ease;
+        }
+        
+        .btn-secondary:hover {
+            background-color: var(--color-primary);
+            color: var(--color-text);
+        }
+
+        /* Custom Form Styles */
+        .form-input {
+            width: 100%;
+            padding: 12px 16px;
+            border: 1px solid var(--color-primary);
+            border-radius: 8px;
+            background-color: var(--color-white);
+            transition: border-color 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .form-input:focus {
+            outline: none;
+            border-color: var(--color-accent);
+            box-shadow: 0 0 0 2px rgba(184, 154, 123, 0.2);
+        }
+        
+        /* Custom date/time picker icon color */
+        input[type="date"]::-webkit-calendar-picker-indicator,
+        input[type="time"]::-webkit-calendar-picker-indicator {
+            filter: invert(50%) sepia(15%) saturate(800%) hue-rotate(350deg) brightness(85%) contrast(85%);
+        }
+
+        /* Gradient Text for Offer */
+        .gradient-text {
+            background: linear-gradient(90deg, #b89a7b, #8c6f50);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+    </style>
+<link rel="stylesheet" href="/index.css">
+</head>
+<body class="overflow-x-hidden">
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/+18093106883" target="_blank" rel="noopener noreferrer" class="fixed bottom-6 right-6 z-50 bg-[#25D366] text-white p-4 rounded-full shadow-lg hover:scale-110 transition-transform duration-300">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.894 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 4.315 1.731 6.086l.001.004 1.416 2.438-1.575 1.485.421.455zm3.725-7.385l.044-.116c.334-.878.232-1.636-.289-2.228-.512-.582-1.112-.8-1.528-.847l-.148-.01c-.486-.062-.89-.046-1.157.042s-.421.217-.588.354c-.167.137-.289.312-.38.528-.09.216-.148.432-.148.648.001.23.06.479.162.727.102.247.232.482.38.707.147.225.322.478.512.734.201.268.417.545.65.832.233.287.486.589.764.881.569.599 1.152.983 1.75 1.171.599.188 1.168.161 1.636.012.468-.149.881-.468 1.112-.925.221-.468.28-.963.248-1.36l-.043-.448z" />
+        </svg>
+    </a>
+
+    <!-- 1. HERO SECTION -->
+    <header class="relative min-h-screen flex items-center justify-center text-center overflow-hidden">
+        <div class="absolute inset-0 bg-cover bg-center bg-no-repeat z-0" style="background-image: url('https://i.postimg.cc/tTwzs3sR/f.jpg');">
+            <div class="absolute inset-0 bg-white/50 backdrop-blur-sm"></div>
+        </div>
+        
+        <div class="relative z-10 p-8 flex flex-col items-center reveal">
+            <img src="https://i.postimg.cc/SK478QQk/logo-zantua.jpg" alt="Zantua Aesthetic Wellness Logo" class="w-32 h-32 md:w-40 md:h-40 rounded-full object-cover mb-6 shadow-xl">
+            
+            <h1 class="text-4xl md:text-6xl font-bold text-gray-800 tracking-tight" style="color: var(--color-text);">
+                Zantua Aesthetic Wellness
+            </h1>
+            
+            <p class="mt-4 text-lg md:text-xl font-light tracking-wider" style="color: var(--color-text-light);">
+                Depilación láser avanzada | Skin Care | Bienestar integral
+            </p>
+            
+            <p class="mt-6 text-2xl md:text-3xl font-medium" style="color: var(--color-accent);">
+                Conecta contigo hoy
+            </p>
+            
+            <a href="https://wa.me/+18093106883" target="_blank" rel="noopener noreferrer" class="mt-10 btn-premium">
+                Reserva ahora
+            </a>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- 2. SECCIÓN OFERTA DESTACADA -->
+        <section class="py-16 sm:py-24 bg-white">
+            <div class="max-w-4xl mx-auto px-6 text-center reveal">
+                <p class="text-sm font-semibold uppercase tracking-widest" style="color: var(--color-accent);">🔥 Oferta limitada</p>
+                <h2 class="mt-4 text-3xl md:text-5xl font-bold gradient-text">
+                    Cuerpo completo – Smooth Full Body
+                </h2>
+                <p class="mt-4 text-4xl md:text-6xl font-light" style="color: var(--color-text);">
+                    por RD$9,500
+                </p>
+                <p class="mt-6 max-w-2xl mx-auto text-base md:text-lg" style="color: var(--color-text-light);">
+                    Resultados visibles, tecnología avanzada y máximo confort en cada sesión. La experiencia de suavidad que mereces.
+                </p>
+            </div>
+        </section>
+
+        <!-- 3. SECCIÓN SESIÓN GRATUITA -->
+        <section class="py-16 sm:py-24 overflow-hidden">
+            <div class="max-w-6xl mx-auto px-6 grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+                <div class="reveal">
+                    <img src="https://i.postimg.cc/gJXVbxNM/ssf.jpg" alt="Mujer recibiendo tratamiento estético" class="rounded-lg shadow-2xl object-cover w-full h-full max-h-[500px]">
+                </div>
+                <div class="reveal">
+                    <h2 class="text-3xl md:text-4xl font-bold tracking-tight" style="color: var(--color-text);">
+                        Prueba antes de decidir ✨
+                    </h2>
+                    <p class="mt-6 text-lg" style="color: var(--color-text-light);">
+                        Te invitamos a vivir una sesión gratuita de depilación láser, diseñada para brindarte confianza, confort y resultados reales.
+                    </p>
+                    <p class="mt-4 text-lg" style="color: var(--color-text-light);">
+                        En Zantua, cada tratamiento es una experiencia de bienestar.
+                    </p>
+                    <a href="#agenda" class="mt-8 btn-secondary">
+                        Agendar sesión gratuita
+                    </a>
+                </div>
+            </div>
+        </section>
+        
+        <!-- 4. SECCIÓN SERVICIOS -->
+        <section class="py-16 sm:py-24 bg-white">
+            <div class="max-w-6xl mx-auto px-6">
+                <div class="text-center mb-12 reveal">
+                     <h2 class="text-3xl md:text-4xl font-bold tracking-tight" style="color: var(--color-text);">
+                        Nuestros Tratamientos Estrella
+                    </h2>
+                    <p class="mt-4 max-w-2xl mx-auto text-lg" style="color: var(--color-text-light);">
+                        Soluciones personalizadas para realzar tu belleza natural con la más alta tecnología.
+                    </p>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                    <!-- Service Card 1 -->
+                    <div class="reveal p-8 border border-gray-200/50 rounded-lg bg-background text-center transition-all duration-300 hover:shadow-xl hover:-translate-y-2">
+                        <h3 class="text-xl font-semibold" style="color: var(--color-accent);">Depilación Láser Avanzada</h3>
+                        <p class="mt-3 text-sm" style="color: var(--color-text-light);">Resultados permanentes con tecnología de punta para una piel suave y sin vello.</p>
+                    </div>
+                    <!-- Service Card 2 -->
+                    <div class="reveal p-8 border border-gray-200/50 rounded-lg bg-background text-center transition-all duration-300 hover:shadow-xl hover:-translate-y-2" style="transition-delay: 100ms;">
+                        <h3 class="text-xl font-semibold" style="color: var(--color-accent);">Skin Care</h3>
+                        <p class="mt-3 text-sm" style="color: var(--color-text-light);">Tratamientos faciales que revitalizan, purifican y rejuvenecen tu piel.</p>
+                    </div>
+                    <!-- Service Card 3 -->
+                    <div class="reveal p-8 border border-gray-200/50 rounded-lg bg-background text-center transition-all duration-300 hover:shadow-xl hover:-translate-y-2" style="transition-delay: 200ms;">
+                        <h3 class="text-xl font-semibold" style="color: var(--color-accent);">Blanqueamiento Íntimo</h3>
+                        <p class="mt-3 text-sm" style="color: var(--color-text-light);">Protocolos seguros y eficaces para unificar el tono de la piel en zonas delicadas.</p>
+                    </div>
+                    <!-- Service Card 4 -->
+                    <div class="reveal p-8 border border-gray-200/50 rounded-lg bg-background text-center transition-all duration-300 hover:shadow-xl hover:-translate-y-2" style="transition-delay: 300ms;">
+                        <h3 class="text-xl font-semibold" style="color: var(--color-accent);">Eliminación de Tatuajes</h3>
+                        <p class="mt-3 text-sm" style="color: var(--color-text-light);">La tecnología láser más avanzada para borrar tatuajes de forma segura y efectiva.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Branding Section -->
+        <section class="relative py-24 sm:py-32">
+            <div class="absolute inset-0 bg-cover bg-center" style="background-image: url('https://i.postimg.cc/4yR9CBKT/lema.jpg');">
+                <div class="absolute inset-0 bg-black/30"></div>
+            </div>
+            <div class="relative max-w-4xl mx-auto px-6 text-center reveal">
+                <h2 class="text-4xl md:text-6xl font-medium text-white tracking-tight">
+                    La estética se convierte en bienestar.
+                </h2>
+            </div>
+        </section>
+
+        <!-- 5. FORMULARIO DE AGENDA -->
+        <section id="agenda" class="py-16 sm:py-24 bg-white">
+            <div class="max-w-2xl mx-auto px-6 reveal">
+                <div class="text-center mb-12">
+                     <h2 class="text-3xl md:text-4xl font-bold tracking-tight" style="color: var(--color-text);">
+                        Agenda tu Cita
+                    </h2>
+                    <p class="mt-4 text-lg" style="color: var(--color-text-light);">
+                        Completa el formulario y nos pondremos en contacto para confirmar tu experiencia Zantua.
+                    </p>
+                </div>
+                
+                <form id="booking-form" class="space-y-6">
+                    <div>
+                        <label for="name" class="sr-only">Nombre</label>
+                        <input type="text" id="name" name="name" required placeholder="Nombre completo" class="form-input">
+                    </div>
+                    <div>
+                        <label for="phone" class="sr-only">Teléfono</label>
+                        <input type="tel" id="phone" name="phone" required placeholder="Teléfono" class="form-input">
+                    </div>
+                    <div>
+                        <label for="treatment" class="sr-only">Tratamiento</label>
+                        <select id="treatment" name="treatment" required class="form-input">
+                            <option value="" disabled selected>¿Qué tratamiento deseas realizarte?</option>
+                            <option value="Depilación láser">Depilación láser</option>
+                            <option value="Skin Care">Skin Care</option>
+                            <option value="Blanqueamiento íntimo">Blanqueamiento íntimo</option>
+                            <option value="Eliminación de tatuajes">Eliminación de tatuajes</option>
+                        </select>
+                    </div>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                        <div>
+                            <label for="date" class="sr-only">Fecha</label>
+                            <input type="date" id="date" name="date" required class="form-input" title="Selecciona una fecha">
+                        </div>
+                        <div>
+                            <label for="time" class="sr-only">Hora</label>
+                            <input type="time" id="time" name="time" required class="form-input" title="Selecciona una hora">
+                        </div>
+                    </div>
+                    <button type="submit" class="w-full btn-premium !py-4 !text-lg">
+                        Agendar Cita por WhatsApp
+                    </button>
+                </form>
+            </div>
+        </section>
+        
+        <!-- 6. UBICACIÓN -->
+        <section class="py-16 sm:py-24">
+            <div class="max-w-6xl mx-auto px-6 text-center reveal">
+                <div class="inline-flex items-center justify-center p-4 rounded-full mb-4" style="background-color: var(--color-primary);">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" style="color: var(--color-accent);" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+                    </svg>
+                </div>
+                <h2 class="text-3xl md:text-4xl font-bold tracking-tight" style="color: var(--color-text);">
+                    Encuéntranos
+                </h2>
+                <p class="mt-4 text-lg" style="color: var(--color-text-light);">
+                    C. Florence Terry Griswuld 16, Santo Domingo, Dominican Republic 10119
+                </p>
+                <div class="mt-8 rounded-lg overflow-hidden shadow-xl aspect-w-16 aspect-h-9">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3784.1165158933256!2d-69.93291888561736!3d18.478201775199127!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8eaf89e0018f3a39%3A0x6b4438317e082103!2sC.%20Florence%20Terry%20Griswold%2016%2C%20Santo%20Domingo%2010119%2C%20Dominican%20Republic!5e0!3m2!1sen!2sus!4v1678886400000!5m2!1sen!2sus" 
+                        width="100%" 
+                        height="450" 
+                        style="border:0;" 
+                        allowfullscreen="" 
+                        loading="lazy" 
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+            </div>
+        </section>
+
+    </main>
+    
+    <!-- 7. FOOTER -->
+    <footer class="py-12" style="background-color: #F8F4F0;">
+        <div class="max-w-6xl mx-auto px-6 text-center">
+            <img src="https://i.postimg.cc/SK478QQk/logo-zantua.jpg" alt="Zantua Logo" class="w-20 h-20 mx-auto rounded-full object-cover mb-4">
+            <p class="text-lg font-medium" style="color: var(--color-text);">Zantua Aesthetic Wellness</p>
+            <p class="mt-2 text-sm" style="color: var(--color-text-light);">
+                Donde la estética se convierte en bienestar.
+            </p>
+            <p class="mt-6 text-xs text-gray-400">
+                &copy; <span id="year"></span> Zantua Aesthetic Wellness. Todos los derechos reservados.
+            </p>
+        </div>
+    </footer>
+
+    <script>
+        // Set current year in footer
+        document.getElementById('year').textContent = new Date().getFullYear();
+
+        // Scroll reveal animation logic
+        const revealElements = document.querySelectorAll('.reveal');
+        const revealObserver = new IntersectionObserver((entries, observer) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.1 });
+
+        revealElements.forEach(el => {
+            revealObserver.observe(el);
+        });
+
+        // Form submission logic to generate WhatsApp message
+        const bookingForm = document.getElementById('booking-form');
+        bookingForm.addEventListener('submit', function(event) {
+            event.preventDefault();
+
+            const name = document.getElementById('name').value;
+            const phone = document.getElementById('phone').value;
+            const treatment = document.getElementById('treatment').value;
+            const date = document.getElementById('date').value;
+            const time = document.getElementById('time').value;
+
+            // Format date for better readability in WhatsApp
+            const dateObj = new Date(date + 'T00:00:00'); // Fix for timezone issues
+            const formattedDate = dateObj.toLocaleDateString('es-ES', {
+                weekday: 'long',
+                year: 'numeric',
+                month: 'long',
+                day: 'numeric'
+            });
+
+            // Format time for better readability
+            const timeParts = time.split(':');
+            const hours = parseInt(timeParts[0], 10);
+            const minutes = timeParts[1];
+            const ampm = hours >= 12 ? 'PM' : 'AM';
+            const formattedHours = hours % 12 || 12; // Convert 24h to 12h, 0 becomes 12
+            const formattedTime = `${formattedHours}:${minutes} ${ampm}`;
+
+            const message = `Hola, soy ${name}. Me gustaría agendar una cita para *${treatment}* el día *${formattedDate}* a las *${formattedTime}*. Mi teléfono es ${phone}.`;
+            
+            const whatsappNumber = '+18093106883';
+            const whatsappURL = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(message)}`;
+
+            // Redirect to WhatsApp
+            window.location.href = whatsappURL;
+        });
+        
+        // Set min date for date picker to today
+        const datePicker = document.getElementById('date');
+        const today = new Date().toISOString().split('T')[0];
+        datePicker.setAttribute('min', today);
+
+    </script>
+<script type="module" src="/index.tsx"></script>
+</body>
+</html>
+   
